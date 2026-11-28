@@ -1,0 +1,28 @@
+
+# Vagrant files
+.vagrant/
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# SSH private keys
+private_key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+

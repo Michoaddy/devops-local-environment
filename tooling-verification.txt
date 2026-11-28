@@ -1,0 +1,111 @@
+==============================================
+ DEVOPS LOCAL ENVIRONMENT TOOLING REPORT
+==============================================
+Date: Sat Nov 28 10:59:38 AM UTC 2026
+Hostname: devops-workstation
+Operating System:
+Description:	Ubuntu 24.04.5 LTS
+
+----------------------------------------------
+Checking: Git
+----------------------------------------------
+git version 2.43.0
+
+----------------------------------------------
+Checking: Docker
+----------------------------------------------
+Docker version 29.9.3, build 5457199
+
+----------------------------------------------
+Checking: Docker Compose
+----------------------------------------------
+Docker Compose version v5.7.1
+
+----------------------------------------------
+Checking: kubectl
+----------------------------------------------
+Client Version: v1.37.2
+Kustomize Version: v5.8.1
+
+----------------------------------------------
+Checking: Minikube
+----------------------------------------------
+minikube version: v1.39.0
+commit: 7a9f6a841470a207de8cf4bafcccee0969d8ba10
+
+----------------------------------------------
+Checking: Helm
+----------------------------------------------
+v3.22.1+gd6c1a0e
+
+----------------------------------------------
+Checking: Terraform
+----------------------------------------------
+Terraform v1.17.2
+on linux_amd64
+
+
+----------------------------------------------
+Checking: Ansible
+----------------------------------------------
+ansible [core 2.16.3]
+  config file = None
+  configured module search path = ['/home/vagrant/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/lib/python3/dist-packages/ansible
+  ansible collection location = /home/vagrant/.ansible/collections:/usr/share/ansible/collections
+  executable location = /usr/bin/ansible
+  python version = 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] (/usr/bin/python3)
+  jinja version = 3.1.2
+  libyaml = True
+
+----------------------------------------------
+Checking: AWS CLI
+----------------------------------------------
+aws-cli/2.40.2 Python/3.14.8 Linux/6.8.0-86-generic exe/x86_64.ubuntu.24
+
+----------------------------------------------
+Checking: Azure CLI
+----------------------------------------------
+Azure-cli    Azure-cli-core    Azure-cli-telemetry
+-----------  ----------------  ---------------------
+2.92.0       2.92.0            1.1.0
+
+----------------------------------------------
+Checking: Node.js
+----------------------------------------------
+v24.22.3
+
+----------------------------------------------
+Checking: npm
+----------------------------------------------
+11.19.1
+
+----------------------------------------------
+Checking: jq
+----------------------------------------------
+jq-1.7
+
+----------------------------------------------
+Checking: Vagrant
+----------------------------------------------
+Vagrant is NOT installed.
+
+==============================================
+ SYSTEM RESOURCE INFORMATION
+==============================================
+
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       1.1Gi       2.7Gi        19Mi       4.2Gi       6.6Gi
+Swap:          2.9Gi          0B       2.9Gi
+
+Disk:
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   31G   15G   14G  53% /
+
+Docker Service:
+active
+
+==============================================
+ VERIFICATION COMPLETE
+==============================================

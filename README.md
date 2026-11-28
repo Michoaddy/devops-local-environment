@@ -165,16 +165,29 @@ kubectl get nodes
 ## 10. Repository Structure
 
 ```text
-devops-local-environment-setup/
+devops-local-environment/
+│
 ├── README.md
 ├── .bashrc
 ├── verify-tools.sh
 ├── tooling-verification.txt
 ├── .gitignore
+│
 └── Screenshots/
+    │
     ├── environment-proof.png
     ├── docker-proof.png
-    └── kubernetes-cluster-proof.png
+    ├── kubernetes-cluster-proof.png
+    │
+    ├── git-version.png
+    ├── vscode-installed.png
+    ├── github-account.png
+    │
+    ├── aws-console.png
+    ├── azure-portal.png
+    │
+    ├── aws-cli-version.png
+    └── azure-cli-version.png
 ```
 
 ## 11. Project Outcome
